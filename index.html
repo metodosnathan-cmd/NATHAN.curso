@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPA Chinesas — Execute e Lucre</title>
+<style>
+body{margin:0;font-family:Arial;background:#0b0b0b;color:#fff}
+.container{max-width:900px;margin:auto;padding:20px}
+h1,h2{text-align:center}
+.hero h1{color:#ff2b2b;font-size:34px}
+.prova-principal img{width:100%;max-width:520px;display:block;margin:20px auto;border-radius:16px;box-shadow:0 0 40px rgba(0,0,0,.8)}
+.alert{background:#ff2b2b;padding:15px;text-align:center;border-radius:10px;font-weight:bold;margin:20px 0}
+.video video{width:100%;border-radius:14px;box-shadow:0 0 30px rgba(0,0,0,.6)}
+.timer{text-align:center;margin:30px 0}
+.timer span{font-size:36px;color:#00ff6a;font-weight:bold}
+.btn{display:block;width:100%;max-width:420px;margin:15px auto;padding:18px;background:linear-gradient(90deg,#ff0000,#ff6a00);color:#fff;text-align:center;font-size:18px;font-weight:bold;border-radius:12px;text-decoration:none;box-shadow:0 0 20px rgba(255,0,0,.6)}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+.galeria img{width:100%;border-radius:12px;box-shadow:0 0 20px rgba(0,0,0,.5)}
+footer{text-align:center;font-size:12px;opacity:.6;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="hero">
+<h1>CPA CHINESAS</h1>
+<p style="text-align:center;">Execute como os chineses. Pare de estudar e comece a lucrar.</p>
+</div>
+
+<div class="prova-principal">
+<img src="FOTO_PRINCIPAL_SAQUE.jpg">
+<p style="text-align:center;">🟢 <strong>Saque real via PIX.</strong> Quem executa, saca.</p>
+</div>
+
+<div class="alert">⚠️ Essa página pode sair do ar a qualquer momento</div>
+
+<div class="video">
+<h2>🎥 Assista antes que removam</h2>
+<video controls playsinline>
+<source src="VID-20251223-WA0004.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="timer">
+<p>⏱️ Oferta encerrando em:</p>
+<span id="timer">15:00</span>
+</div>
+
+<a href="SEU_LINK_DE_COMPRA" class="btn">🔥 QUERO ENTRAR AGORA</a>
+<a href="SEU_LINK_DE_COMPRA" class="btn">⚡ GARANTIR MINHA VAGA</a>
+<a href="SEU_LINK_DE_COMPRA" class="btn">💰 COMEÇAR A LUCRAR HOJE</a>
+
+<h2>📸 Provas Reais</h2>
+<div class="galeria">
+<img src="FOTO_SAQUE_1.jpg">
+<img src="FOTO_SAQUE_2.jpg">
+<img src="FOTO_SAQUE_3.jpg">
+</div>
+
+<footer>Execução real • Resultados variam • Não é promessa</footer>
+</div>
+
+<script>
+let tempo=15*60;
+setInterval(()=>{
+let m=String(Math.floor(tempo/60)).padStart(2,'0');
+let s=String(tempo%60).padStart(2,'0');
+document.getElementById('timer').innerText=`${m}:${s}`;
+tempo--;
+if(tempo<0)tempo=15*60;
+},1000);
+</script>
+</body>
+</html>
